@@ -1,10 +1,9 @@
-=== All Pages In Custommize: see all the pages in the Customize preview ===
+=== All Pages In Customize ===
 Contributors: giuse
-Tags: customize, navigation, pages
+Tags: customize
 Requires at least: 4.6
-Tested up to: 7.2
+Tested up to: 5.9
 Stable tag: 0.0.2
-Donate link: buymeacoffee.com/josem
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -26,24 +25,12 @@ After activating All Pages In Customize, you will see the panel "All Pages" in A
 Expanding the panel "All pages" you have a dropdown list for each post type. Just select the single post or page you wish to see in the customize preview, and you will see it.
 
 
-== How to see a specific page in the customize preview that isn't included in the site navigation ==
-* Install All Pages In Customize
-* Go to Appearance => Customize
-* Click on All pages
-* Select the page that you want to see
+== Installation ==
 
-
-== Help ==
-If you need help open a thread on the support forum of this plugin.
-Please, before posting enable the debugging in wp-config.php. Need a step-by-step guide? Read <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">this detailed tutorial</a> on <a href="https://freesoul-deactivate-plugins.com/how-to-enable-debugging-in-wordpress-a-step-by-step-guide/">how to enable debugging in WordPress</a> to learn more.
-
-
-= Custom Plugin Development =
-
-Need to customize this plugin or build a custom WordPress plugin from scratch? I offer professional custom plugin development services, from adapting existing plugins to meet your specific requirements to developing fully custom solutions tailored to your needs.
-
-Learn more about my [custom WordPress plugin development services](https://josemortellaro.com/custom-wordpress-plugin/) or [book a free discovery call](https://josemortellaro.com/custom-plugin-call/) to discuss your project and explore the best solution for your requirements.
-
+1. Upload the entire `all-pages-in-customize` folder to the `/wp-content/plugins/` directory or install it using the usual installation button in the Plugins administration page.
+2. Activate the plugin through the 'Plugins' menu in WordPress.
+3. After successful activation you will see the panel "All pages" in the customize.
+4. All done. Good job!
 
 
 == Screenshots ==

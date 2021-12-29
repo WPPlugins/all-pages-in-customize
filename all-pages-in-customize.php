@@ -4,7 +4,6 @@ Plugin Name: All Pages In Customize
 Description: It gives you the possibility to see every page in the Customizer preview
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com
-Plugin URI: https://josemortellaro.com
 Text Domain: eos-apic
 Domain Path: /languages/
 Version: 0.0.2
