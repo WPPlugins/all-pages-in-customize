@@ -26,10 +26,16 @@ if( !function_exists( 'eos_apic_customize_register' ) ){
        array( 'sanitize_callback' => 'sanitize_text_field','transport' => 'postMessage','default' => '0' )
      );
      $values = array( 0 => esc_html__( '-- Select --','eos-apic' ) );
-     $posts = get_posts( array( 'posts_per_page' => -1,'post_type' => $post_type,'field' => array( 'ids','post_title' ) ) );
+     $posts = get_posts( array( 'posts_per_page' => -1,'orderby' => 'title','order' => 'ASC','post_type' => $post_type,'field' => array( 'ids','post_title' ) ) );
      $post_type_obj = get_post_type_object( $post_type );
+     $mobile_ids = false;
+     if( function_exists( 'eos_scfm_get_main_options_array' ) ){
+       $mobile_ids = eos_scfm_get_main_options_array();
+       $mobile_ids = isset( $mobile_ids['mobile_ids'] ) && !empty( $mobile_ids['mobile_ids'] ) ? $mobile_ids['mobile_ids'] : false;
+     }
      foreach( $posts as $post ){
-       $values[absint( $post->ID )] = esc_html( $post->post_title );
+       $after_title = $mobile_ids && is_array( $mobile_ids ) && in_array( $post->ID,$mobile_ids ) ? ' &#128241;' : '';
+       $values[absint( $post->ID )] = esc_html( $post->post_title ).$after_title;
      }
      if( !empty( $values ) ){
        $wp_customize->add_control(
